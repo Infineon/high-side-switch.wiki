@@ -18,4 +18,4 @@ This Arduino shield comes with 4 high side switches BTS700x-1EPP (with different
 * Smaller package size for area savings
 * Very low output leakage current (≤ 0.5 μA up to 85°C)
 
-On the next page you will find the [Getting-Started-Guide](href="Getting Started")
+On the next page you will find the <a href="Getting Started">Getting-Started-Guide<a/>.
