@@ -25,4 +25,4 @@ The easiest way to deploy the example code to the microcontroller is to use the 
 
 To install the library of the PROFET-Shield inside the Arudino IDE there are two options. The first option is to include the library as .ZIP file. Therefore, you have to go to the [Git-Repository](https://github.com/Infineon/high-side-switch) and click on the "Clone or download" button on the right, top corner. Then chose "Download ZIP".
 
-![](include_zip.gif)
+![](include-zip.gif)
