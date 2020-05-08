@@ -39,4 +39,4 @@ Inside of the plug-in go to the "Platforms" tab. Here you have to search for the
 
 ![](gifs/platformio.gif)
 
-Now you should be able to chose Infineon XMC boards when you create a new project with PlatformIO. The libraries can be found in the "Libraries" tab inside the PlatformIO interface.
+Now you should be able to chose Infineon XMC boards when you create a new project with PlatformIO. The libraries can be found in the "Libraries" tab inside the PlatformIO interface. There you can install them directly. You can also include them into platformio.ini-file to use them. Details can you find [here](https://docs.platformio.org/en/latest/projectconf/). PlatfromIO offers a lot of customization options which can be found on the official [website](https://docs.platformio.org/en/latest/).
