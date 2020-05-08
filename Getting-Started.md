@@ -6,7 +6,7 @@ The PROFET-Shield can be used with all platforms that support the Arduino form f
 
 To connect the shield you just have to assure that the notch of the Arduino Uno and the shield are above each other. Then you can just plug the shield on top of the Arduino. This is also possible with the XMC1100 Bootkit and the XMC4700 Relaxkit (see also <a href="Supported Platforms">Supported Platforms</a>). Be aware that the XMC4700 Relaxkit don't have this notch, at least not physically. But the notch is implied with white lines.
 
-PICTURE OF THE ARUDINO UNO AS WELL AS THE SHIELD WITH HIGHLIGHTED NOTCH
+<img src="images/Uno-marked.png" height="160px" title="Arduino Uno with highlighted notch (red)" /> <img src="images/Highside-marked.png" height="160px" title="PROFET-Shield with highlighted notch (green)" />
 
 The pin headers can also be used to figure out the right orientation. There is only one way to properly connect them.
 
@@ -16,7 +16,7 @@ PICTURE OF THE ARDUINO WITH ATTACHED SHIELD
 
 Now you can attach the power supply to the battery pad on the board. There are two, one for a high wire gauge and the other is next to the switches pads and is meant for small cables. Don't forget to connect the ground wire!
 
-PICTURE THAT SHOWS THE GND AND BAT PAD ON THE BOARD
+<img src="images/Profet-Bat-and-GND.png" height="160px" title="This pictures shows the battery and ground pads" />
 
 Now you only have to attach your desired load to the desired switch. For getting familiar with the board it is recommended to use a resistive load to check the functionality of the board the shield.
 
