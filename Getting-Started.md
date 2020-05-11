@@ -12,7 +12,7 @@ The pin headers can also be used to figure out the right orientation. There is o
 
 As soon as the shield is connected to the Arduino you can connect a Micro-USB cable to the Arduino to power up the microcontroller. Make sure that no code or the example code of this repository is flashed to the microcontroller. Otherwise it can happen that the board is already activating one of the switches.
 
-PICTURE OF THE ARDUINO WITH ATTACHED SHIELD
+<img src="images/Uno-and-Profet.png" height="200px" title="Stacked Arduino Uno with the PROFET" />
 
 Now you can attach the power supply to the battery pad on the board. There are two, one for a high wire gauge and the other is next to the switches pads and is meant for small cables. Don't forget to connect the ground wire!
 
