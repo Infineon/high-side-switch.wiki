@@ -18,7 +18,7 @@ Now you can attach the power supply to the battery pad on the board. There are t
 
 <img src="images/Profet-Bat-and-GND.png" height="200px" title="This pictures shows the battery and ground pads" />
 
-Now you only have to attach your desired load to the desired switch. For getting familiar with the board it is recommended to use a resistive load to check the functionality of the board the shield.
+Now you only have to attach your desired load to the desired switch. For getting familiar with the board it is recommended to use a resistive load to check the functionality of the board and the shield.
 
 ## Install the right software
 The easiest way to deploy the example code to the microcontroller is to use the Arduino IDE. The IDE can be downloaded [here](https://www.arduino.cc/en/Main/Software) (official Arduino website). A detailed installation guide can be found [here](https://github.com/Infineon/XMC-for-Arduino#installation-instructions).
@@ -28,6 +28,12 @@ To install the library of the PROFET-Shield inside the Arudino IDE there are two
 When the download has finished open the Arduino IDE. In the IDE open the drop-down menu of "Sketch" and chose "Include Library". Another drop-down menu opens. Here chose "Add .ZIP Library...". Navigate to the folder where the .ZIP has been downloaded to. Select the file and press "Open". Now you should be able to see the example of the PROFET-Shield as well as the library in the library section of the Arduino IDE.
 
 ![](gifs/include-zip.gif)
+
+The second option is to include the library with the integrated library manager of the Arduino IDE. In order to do this you have to go to "Tools" and click on "Manage Libraries ...". Here you enter "high-side-switch" into the search bar and press on and wait until the library appears in the window. Now chose a desired version and install it with the "Install" button.
+
+![](gifs/arduino-lib-manager.gif)
+
+Now the library is added to your Arduino IDE and you can find the library inside the example folder and you're able to add the library to a sketch with the "Include Library ..." functionality of the Arduino IDE.
 
 The Arduino IDE offers the basic needed features to program the microcontroller as well as make changes to the code, but it is not very suited to further software development. Therefore, you can also use another IDE to develop software for the board, to be precise, a plug-in for Visual Studio Code. The plug-in is called PlatformIO and to install you first have to install VS Code, which can be found [here](https://code.visualstudio.com/). Download and install VS Code.
 
