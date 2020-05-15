@@ -8,7 +8,16 @@ The library is set up in a way that should make it quite easy to port it to diff
 
 As you can see the platform abstractions layer (PAL) is the basis of the library. Like mentioned above the PAL is written highly abstracted. Therefore, the PAL consists basically only of virtual functions. It defines all necessary classes and functions that are required to represent the PROFET-Shield.
 
-This virtual classes are then used to build a core library for the PROFET. This core library includes two classes. A class of a single high-side-switch as well as a class of the PROFET-Board, which consists of four high-side-switches. This has the advantage that the library could also be used for an single switch in a other application where only a switch is needed. The structure is shown in the next picture.
+This virtual classes are then used to build a core library for the PROFET. This core library includes two classes. A class of a single high-side-switch as well as a class of the PROFET-Board, which consists of four high-side-switches. This has the advantage that the library could also be used for an single switch in a other application where only a switch is needed instead of the whole board. The structure is shown in the next picture.
 
 <img src="images/profet-structure.png" height="300ptx">
+
+## API
+In this section the API of the PROFET is explained in detail. The API is as simplified as possible. Therefore, the library only includes a handful of functions. These functions will now be explained in detail.
+
+The first function is the initialization function of the PROFET-Board.
+```cpp
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
 
